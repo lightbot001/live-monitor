@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local runtime/cache output
+.runtime/
+_tmp_reports/
+doctor_result.json
+
+# Frontend dependencies/build output
+frontend/node_modules/
+frontend/dist/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
